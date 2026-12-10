@@ -1,4 +1,4 @@
-- name: Android SDK einrichten
+ - name: Android SDK einrichten
         uses: android-actions/setup-android@v3
 
       - name: APK bauen
